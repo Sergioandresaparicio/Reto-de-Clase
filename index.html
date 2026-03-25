@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimientos del Caballo</title>
+    <!-- Aquí conectamos nuestro archivo de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <h1>♟️ Calculadora de Movimientos del Caballo</h1>
+        
+        <div class="panel-control">
+            <label for="fila">Fila (1-8):</label>
+            <input type="number" id="fila" min="1" max="8" placeholder="Ej: 4">
+
+            <label for="columna">Columna (1-8):</label>
+            <input type="number" id="columna" min="1" max="8" placeholder="Ej: 5">
+
+            <button id="btn-calcular">Calcular Movimientos</button>
+        </div>
+
+        <!-- Aquí mostraremos los mensajes de error o éxito -->
+        <div id="mensaje-error" class="error-mensaje"></div>
+
+        <!-- Aquí mostraremos la lista de casillas posibles -->
+        <div id="resultado" class="resultado-cajas">
+            <p>Los movimientos posibles aparecerán aquí...</p>
+        </div>
+    </div>
+
+    <!-- Aquí conectamos nuestro archivo de lógica -->
+    <script src="script.js"></script>
+</body>
+</html>
